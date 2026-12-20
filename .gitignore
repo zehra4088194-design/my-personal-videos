@@ -1,0 +1,10 @@
+notes.wav
+__pycache__/
+*.log
+*.mp4
+*.mov
+*.MOV
+*.MP4
+*.zip
+.env*
+.venv/
