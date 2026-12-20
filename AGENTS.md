@@ -1,5 +1,7 @@
 # Editing future videos
 
+When a new chat in this repository contains just one video link, treat it as a request to edit that video and deliver the finished MP4. Follow any explicit instructions from the creator instead if present. Download the accessible source, inspect the framing and transcribe the dialogue with timestamps. Build original animated icons and graphics around the meaning of the spoken points, adapt the layout to the source, render and review the full edit, then follow the private download steps below. Proceed without asking for the usual editing brief. If access fails or a critical detail is unclear, ask only for what is missing.
+
 The creator prefers Urdu or Roman Urdu communication and visual storytelling. Start from the new source, compare any provided raw and finished references and map spoken beats to the actual edit. Verify uncertain phrases before quoting. Keep the original performance, voice and intentional documentary inserts clear.
 
 * Use the illustrated cut as a style reference. Animate the action in the dialogue. For example, connect a parent to five children, distribute coins between branches or move the pans of a balance. Create new drawings when the topic changes. Text alone is insufficient.
